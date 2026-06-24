@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DatP</title>
+    <link href="indexstyles.css " rel="stylesheet">
+</head>
+<body>
+    <div id="barabove" class="barabove">
+        <div>
+            <p class="titlebar" id="titlebar">Datp</p>
+        </div>
+        <div>  
+            <a href="about.html" class="linkabout">Guide</a>
+        </div>
+    </div>
+    
+    <div id="inputdiv" class="inputdiv">
+        <div class="titleinputdiv">
+            <p>Graph title:<div style="width: 5px;"></div></p><input id="titleinput">
+        </div>
+        <div class="titleinputdiv">
+            <p>Units:<div style="width: 40px;"></div></p><input id="unitinput">
+        </div>
+        <div class="labeldiv">
+            <div class="label">name</div><div class="label">variable</div>
+        </div>
+        <div class="textinputdiv" id="textinputdiv">
+
+            <input class="textinput" id="textrow0"><input class="variable1input" id="variablerow0">
+        </div>
+    </div>
+    <div class="addRowButtonDiv">   
+        <button class="addRowButton" onclick="addRow()">+</button>
+        <button onclick="generateGraph()">generate</button>
+        <select id="typeselect">
+            <option value="line">line</option>
+            <option value="bar">bar</option>
+            <option value="pie">pie</option>
+            <option value="scatter">scatter</option>
+            <option value="radar">radar</option>
+            <option value="doughnut">doughnut</option>
+            <option value="polarArea">polar area</option>
+            <option value="bubble">bubble</option>
+        </select>
+    </div>
+    <div>
+    <canvas id="myChart"></canvas>
+    </div>
+    <div class="separatordiv"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>

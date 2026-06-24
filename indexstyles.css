@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+}
+
+.barabove {
+    background-color: #0e033f;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 5vh;
+}
+
+.titlebar {
+    margin: 0;
+    color: #fff;
+    font-size: 2rem;
+    padding: 0.5rem;
+    margin-left: 1rem;
+
+}
+
+.linkabout {
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: #fff;
+    margin-right: 2rem;
+}
+
+.textinputdiv {
+    display: flex;
+    justify-content: center;
+}
+
+.labeldiv {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 5vh;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+}
+.label {
+    margin-left: 6%;
+}
+
+.addRowButtonDiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.addRowButton {
+    margin-right: 1rem;
+}
+
+.titleinputdiv {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 2rem;
+    align-items: center;
+}
+
+#myChart {
+    width: 10px;
+    height: 90vh;
+    
+}
+
+.separatordiv {
+    height: 20rem;
+}
